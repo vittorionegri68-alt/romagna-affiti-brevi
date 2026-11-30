@@ -854,6 +854,8 @@ function Footer() {
           <div style={{ fontFamily: "'DM Sans',sans-serif", fontSize: "0.7rem",
             color: "rgba(255,255,255,0.3)" }}>
             © {new Date().getFullYear()} Romagna Affitti Brevi · Tutti i diritti riservati
+            <br />
+            <a href="https://www.aim-vns.com" style={{ color: "rgba(255,255,255,0.3)", textDecoration: "none" }}>Visibilità AI a cura di AI'm by VNS</a>
           </div>
         </div>
       </div>
