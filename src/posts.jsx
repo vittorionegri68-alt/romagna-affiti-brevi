@@ -1,10 +1,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// posts.jsx — Articoli blog per Romagna Affitti Brevi (versione italiana)
+// posts.jsx: Articoli blog per Romagna Affitti Brevi (versione italiana)
 //
 // Come aggiungere un nuovo articolo:
 // 1. Copia il blocco template qui sotto
 // 2. Compila tutti i campi
-// 3. Salva — l'articolo appare automaticamente nella sezione blog
+// 3. Salva, l'articolo appare automaticamente nella sezione blog
 //
 // Struttura contenuto:
 //   { tipo: "paragrafo", testo: "..." }

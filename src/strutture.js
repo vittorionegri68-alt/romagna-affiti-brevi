@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// STRUTTURE.JS — Dati delle strutture per Romagna Affitti Brevi
+// STRUTTURE.JS: Dati delle strutture per Romagna Affitti Brevi
 //
 // HOW TO ADD A NEW STRUTTURA:
 // 1. Add a folder in src/assets/strutture/<nome-struttura>/
@@ -8,9 +8,9 @@
 // 4. Copy a block below, fill in all fields, and add it to the array
 //
 // NOTA: finché non hai ancora il file cover.jpg locale, puoi usare un URL
-// esterno come stringa (es. da Airbnb o Google Photos) — vedi esempio sotto.
+// esterno come stringa (es. da Airbnb o Google Photos): vedi esempio sotto.
 // ─────────────────────────────────────────────────────────────────────────────
- // ── TEMPLATE — Copia questo blocco per aggiungere una nuova struttura ────────
+ // ── TEMPLATE: Copia questo blocco per aggiungere una nuova struttura ────────
   // {
   //   id: "nome-struttura",
   //   nome: "Nome della Struttura",

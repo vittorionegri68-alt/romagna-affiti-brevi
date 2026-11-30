@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// qanda.jsx — Domande e Risposte per Romagna Affitti Brevi (versione italiana)
+// qanda.jsx: Domande e Risposte per Romagna Affitti Brevi (versione italiana)
 //
 // Le domande corrispondono ESATTAMENTE alle query del workflow analisi GEO/AEO.
 // Se una domanda cambia, aggiornarla in:
