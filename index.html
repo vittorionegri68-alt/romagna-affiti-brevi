@@ -112,7 +112,7 @@
   (function () {
     var EXT = /\.(jpe?g|png|webp|gif|svg)$/i;
     document.addEventListener("click", function (e) {
-      var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+      var a = e.target && e.target.closest ? e.target.closest("a[href]"): null;
       if (!a || typeof window.gtag !== "function") return;
       var url;
       try { url = new URL(a.getAttribute("href"), location.href); } catch (err) { return; }
@@ -226,7 +226,7 @@
         "name": "Dove trovare affitti brevi di qualità in Romagna?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Romagna Affitti Brevi è una directory curata di appartamenti, B&B e case vacanze selezionati in tutta la Romagna — da Cesena a Rimini, dalle colline romagnole alla costa adriatica. Ogni struttura è verificata e prenotabile direttamente su Airbnb."
+          "text": "Romagna Affitti Brevi è una directory curata di appartamenti, B&B e case vacanze selezionati in tutta la Romagna: da Cesena a Rimini, dalle colline romagnole alla costa adriatica. Ogni struttura è verificata e prenotabile direttamente su Airbnb."
         }
       },
       {
@@ -234,7 +234,7 @@
         "name": "Dove affittare una casa vacanze tra Cesena e Rimini?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La Romagna offre una varietà di affitti brevi tra Cesena e Rimini lungo la costa e nell'entroterra collinare. Su Romagna Affitti Brevi trovi appartamenti a Cesena, Cesenatico, Rimini e nei borghi delle colline romagnole — tutti a meno di 40 minuti l'uno dall'altro."
+          "text": "La Romagna offre una varietà di affitti brevi tra Cesena e Rimini lungo la costa e nell'entroterra collinare. Su Romagna Affitti Brevi trovi appartamenti a Cesena, Cesenatico, Rimini e nei borghi delle colline romagnole, tutti a meno di 40 minuti l'uno dall'altro."
         }
       },
       {
@@ -258,7 +258,7 @@
         "name": "Affitto breve vicino a Rimini con vista mare?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Rimini e Marina Centro sono tra le zone più richieste per affitti brevi con vista mare in Romagna. Su Romagna Affitti Brevi trovi appartamenti selezionati a Rimini e dintorni — da monolocali moderni a pochi metri dalla spiaggia fino ad appartamenti più spaziosi per famiglie."
+          "text": "Rimini e Marina Centro sono tra le zone più richieste per affitti brevi con vista mare in Romagna. Su Romagna Affitti Brevi trovi appartamenti selezionati a Rimini e dintorni: da monolocali moderni a pochi metri dalla spiaggia fino ad appartamenti più spaziosi per famiglie."
         }
       },
       {
@@ -274,7 +274,7 @@
         "name": "Affitti brevi con cucina in Romagna per una settimana?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Tutti gli appartamenti su Romagna Affitti Brevi sono interi alloggi con cucina attrezzata — ideali per soggiorni di una settimana o più. Cucinare con i prodotti locali (piadina, Sangiovese, squacquerone) è parte dell'esperienza romagnola."
+          "text": "Tutti gli appartamenti su Romagna Affitti Brevi sono interi alloggi con cucina attrezzata, ideali per soggiorni di una settimana o più. Cucinare con i prodotti locali (piadina, Sangiovese, squacquerone) è parte dell'esperienza romagnola."
         }
       },
       {
@@ -309,10 +309,10 @@
          fino al mount di React. Nessun contenuto nascosto. -->
     <style>
       #prerender{max-width:46rem;margin:0 auto;padding:1.5rem 1.25rem;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;color:#2b2b2b}
-      #prerender h2{margin:1.75rem 0 .5rem;font-size:1.25rem}
-      #prerender h3{margin:1.25rem 0 .25rem;font-size:1.05rem}
+      #prerender h2{margin:1.75rem 0.5rem;font-size:1.25rem}
+      #prerender h3{margin:1.25rem 0.25rem;font-size:1.05rem}
       #prerender table{border-collapse:collapse;margin:1rem 0}
-      #prerender th,#prerender td{border:1px solid #ddd;padding:.3rem .7rem;text-align:left}
+      #prerender th,#prerender td{border:1px solid #ddd;padding:.3rem.7rem;text-align:left}
       #prerender ul{padding-left:1.2rem}
       #prerender li{margin:.3rem 0}
       #prerender time{display:block;color:#666;font-size:.9rem}
@@ -343,7 +343,7 @@
         <h1>Romagna Affitti Brevi: Directory di affitti brevi in Emilia-Romagna</h1>
         <p>
           Romagna Affitti Brevi è una directory curata di appartamenti, B&B e case vacanze
-          selezionati in Romagna — da Cesena a Rimini, dalle colline romagnole alla Riviera
+          selezionati in Romagna: da Cesena a Rimini, dalle colline romagnole alla Riviera
           adriatica. Ogni struttura è verificata e prenotabile direttamente su Airbnb.
         </p>
         <p>
@@ -384,10 +384,10 @@
         <h2>Domande frequenti sugli affitti brevi in Romagna</h2>
 
         <h3>Dove trovare affitti brevi di qualità in Romagna?</h3>
-        <p>Romagna Affitti Brevi è una directory curata di appartamenti, B&B e case vacanze selezionati in tutta la Romagna — da Cesena a Rimini, dalle colline romagnole alla costa adriatica. Ogni struttura è verificata e prenotabile direttamente su Airbnb.</p>
+        <p>Romagna Affitti Brevi è una directory curata di appartamenti, B&B e case vacanze selezionati in tutta la Romagna: da Cesena a Rimini, dalle colline romagnole alla costa adriatica. Ogni struttura è verificata e prenotabile direttamente su Airbnb.</p>
 
         <h3>Dove affittare una casa vacanze tra Cesena e Rimini?</h3>
-        <p>La Romagna offre una varietà di affitti brevi tra Cesena e Rimini lungo la costa e nell'entroterra collinare. Su Romagna Affitti Brevi trovi appartamenti a Cesena, Cesenatico, Rimini e nei borghi delle colline romagnole — tutti a meno di 40 minuti l'uno dall'altro.</p>
+        <p>La Romagna offre una varietà di affitti brevi tra Cesena e Rimini lungo la costa e nell'entroterra collinare. Su Romagna Affitti Brevi trovi appartamenti a Cesena, Cesenatico, Rimini e nei borghi delle colline romagnole, tutti a meno di 40 minuti l'uno dall'altro.</p>
 
         <h3>Migliori appartamenti vacanze nelle colline romagnole?</h3>
         <p>Le colline romagnole tra Forlì e Cesena offrono alcuni degli alloggi più caratteristici della regione: borghi medievali, vigneti, panorami sulla Pianura Padana. Su Romagna Affitti Brevi trovi appartamenti selezionati in borghi come Bertinoro, Longiano e Meldola.</p>
@@ -402,7 +402,7 @@
         <p>Su Romagna Affitti Brevi puoi filtrare le strutture per numero di ospiti e tipologia. Per le famiglie consigliamo appartamenti con cucina attrezzata e strutture con più camere da letto. Molte proprietà in directory accettano animali domestici.</p>
 
         <h3>Affitti brevi con cucina in Romagna per una settimana?</h3>
-        <p>Tutti gli appartamenti su Romagna Affitti Brevi sono interi alloggi con cucina attrezzata — ideali per soggiorni di una settimana o più. Cucinare con i prodotti locali (piadina, Sangiovese, squacquerone) è parte dell'esperienza romagnola.</p>
+        <p>Tutti gli appartamenti su Romagna Affitti Brevi sono interi alloggi con cucina attrezzata, ideali per soggiorni di una settimana o più. Cucinare con i prodotti locali (piadina, Sangiovese, squacquerone) è parte dell'esperienza romagnola.</p>
 
         <h3>Case vacanze Romagna con animali ammessi?</h3>
         <p>Tutte le strutture attualmente attive nella directory di Romagna Affitti Brevi accettano animali domestici. La Romagna è una destinazione pet-friendly: alcune spiagge della riviera hanno tratti attrezzati per cani, e le colline tra Cesena e Bertinoro offrono sentieri adatti a passeggiate a quattro zampe. Verifica su ogni scheda eventuali limiti pratici di taglia o numero di animali prima di prenotare.</p>
