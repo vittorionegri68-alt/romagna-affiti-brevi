@@ -7,7 +7,7 @@ Questa cartella contiene le immagini delle strutture.
 ```
 src/assets/strutture/
 ├── casa-cavour/
-│   ├── cover.jpg      ← Foto principale (obbligatoria) — consigliato: 800×500px
+│   ├── cover.jpg      ← Foto principale (obbligatoria), consigliato: 800×500px
 │   └── logo.png       ← Logo della struttura (opzionale)
 │
 ├── nome-struttura-2/

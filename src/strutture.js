@@ -57,7 +57,7 @@ export const strutture = [
     camere: 2,
     bagni: 1,
     animali: true,
-    descrizione: "Appartamento di design nel centro storico di Bertinoro — il \"Balcone della Romagna\". Arredamento curato, cucina completa, WiFi fibra. Ideale per coppie, famiglie e smart workers.",
+    descrizione: "Appartamento di design nel centro storico di Bertinoro, il \"Balcone della Romagna\". Arredamento curato, cucina completa, WiFi fibra. Ideale per coppie, famiglie e smart workers.",
     tag: ["WiFi fibra", "Cucina completa", "A/C", "Parcheggio pubblico", "Self check-in"],
     distanze: [
       { luogo: "Cesena", tempo: "15 min" },

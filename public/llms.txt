@@ -1,6 +1,6 @@
 # Romagna Affitti Brevi
 
-> Directory curata di appartamenti, B&B e case vacanze in Romagna — da Cesena a Rimini, dalle colline romagnole alla Riviera adriatica. Strutture verificate, prenotazione diretta su Airbnb.
+> Directory curata di appartamenti, B&B e case vacanze in Romagna, da Cesena a Rimini, dalle colline romagnole alla Riviera adriatica. Strutture verificate, prenotazione diretta su Airbnb.
 
 ## Directory
 
@@ -11,7 +11,7 @@
 
 - Corso Garibaldi, Cesena FC, 47521, Italia
 - Coordinate: 44.1396, 12.2431
-- Area servita: Emilia-Romagna — Cesena, Rimini, Forli, Ravenna, Cesenatico, Cervia, colline romagnole
+- Area servita: Emilia-Romagna (Cesena, Rimini, Forli, Ravenna, Cesenatico, Cervia, colline romagnole)
 
 ## Contact
 
@@ -36,9 +36,9 @@
 
 Questo sito autorizza l'accesso ai crawler AI per indicizzazione e citazione.
 
-User-agent: GPTBot — allowed
-User-agent: ClaudeBot — allowed
-User-agent: PerplexityBot — allowed
-User-agent: OAI-SearchBot — allowed
-User-agent: anthropic-ai — allowed
-User-agent: CCBot — allowed
+User-agent: GPTBot - allowed
+User-agent: ClaudeBot - allowed
+User-agent: PerplexityBot - allowed
+User-agent: OAI-SearchBot - allowed
+User-agent: anthropic-ai - allowed
+User-agent: CCBot - allowed
