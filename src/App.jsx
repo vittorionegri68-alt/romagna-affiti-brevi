@@ -17,6 +17,14 @@ const C = {
   shadow:   "0 4px 24px rgba(26,22,18,0.08)",
 };
 
+// ── Rimando a Casa Cavour ─────────────────────────────────────────────────────
+// Stesse costanti di generate-blog-pages.mjs: il lettore React in pagina e la
+// pagina statica /post/ devono puntare allo stesso articolo, altrimenti i due
+// percorsi di lettura divergono.
+const CASA_CAVOUR_URL = "https://www.casa-cavour.com/";
+const CASA_CAVOUR_POST_URL = "https://www.casa-cavour.com/post/geo-aeo-alloggiare-colline-romagnole-2026.html";
+const CASA_CAVOUR_POST_ANCHOR = "Dove alloggiare per visitare le colline romagnole";
+
 // ── Scroll reveal ─────────────────────────────────────────────────────────────
 function useReveal(threshold = 0.1) {
   const ref = useRef(null);
@@ -550,6 +558,20 @@ function BlogSection() {
               }
               return null;
             })}
+            <div style={{ marginTop: "3rem", paddingTop: "2rem",
+              borderTop: `1px solid ${C.border}` }}>
+              <p style={{ fontSize: "0.92rem", color: C.textMid, lineHeight: 1.8,
+                fontFamily: "'DM Sans',sans-serif", margin: 0 }}>
+                Vuoi scoprire di più sulle colline romagnole? Leggi anche{" "}
+                <a href={CASA_CAVOUR_POST_URL} target="_blank" rel="noopener noreferrer"
+                  style={{ color: C.gold, fontWeight: 700, textDecoration: "none",
+                    borderBottom: `1px solid ${C.gold}` }}>{CASA_CAVOUR_POST_ANCHOR}</a>
+                {" "}su{" "}
+                <a href={CASA_CAVOUR_URL} target="_blank" rel="noopener noreferrer"
+                  style={{ color: C.gold, fontWeight: 700, textDecoration: "none",
+                    borderBottom: `1px solid ${C.gold}` }}>Casa Cavour</a>, la casa vacanze del gruppo a Bertinoro.
+              </p>
+            </div>
             <div style={{ marginTop: "3rem", paddingTop: "2rem",
               borderTop: `1px solid ${C.border}`,
               display: "flex", justifyContent: "center" }}>
